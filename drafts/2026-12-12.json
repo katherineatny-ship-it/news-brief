@@ -24,11 +24,21 @@
           "12/14（週一）台股能否隨美股晶片股反彈止跌、外資賣超是否收斂",
           "12/17 央行理監事會利率與房市信用管制決定"
         ],
-        "tags": ["股市", "匯率", "財經"],
+        "tags": [
+          "股市",
+          "匯率",
+          "財經"
+        ],
         "thread": "tw-stock-crash-2026-11",
         "sources": [
-          {"name": "中央社：台股重摔2065.73點寫史上第6大跌點", "url": "https://www.cna.com.tw/news/afe/202612110118.aspx"},
-          {"name": "自由財經：外資大賣501億", "url": "https://ec.ltn.com.tw/article/breakingnews/5670152"}
+          {
+            "name": "中央社：台股重摔2065.73點寫史上第6大跌點",
+            "url": "https://www.cna.com.tw/news/afe/202612110118.aspx"
+          },
+          {
+            "name": "自由財經：外資大賣501億",
+            "url": "https://ec.ltn.com.tw/article/breakingnews/5670152"
+          }
         ]
       },
       {
@@ -50,11 +60,21 @@
         "watch": [
           "下週 G20 期間美中領袖可能會晤，對科技管制與關稅的訊號"
         ],
-        "tags": ["股市", "國際", "科技AI"],
+        "tags": [
+          "股市",
+          "國際",
+          "科技AI"
+        ],
         "thread": "ai-infra-funding-2026",
         "sources": [
-          {"name": "The Motley Fool：Stock Market Today, Dec. 11", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"},
-          {"name": "The Company Chronicle：Stocks close mixed", "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"}
+          {
+            "name": "The Motley Fool：Stock Market Today, Dec. 11",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+          },
+          {
+            "name": "The Company Chronicle：Stocks close mixed",
+            "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+          }
         ]
       },
       {
@@ -75,10 +95,17 @@
         "watch": [
           "12/14-15 G20 峰會期間川習是否會面、休戰延長期限與條件"
         ],
-        "tags": ["國際", "兩岸", "財經"],
+        "tags": [
+          "國際",
+          "兩岸",
+          "財經"
+        ],
         "thread": "us-china-trade-truce",
         "sources": [
-          {"name": "中央社：中國駐美大使謝鋒預告川習四會G20期間有望登場", "url": "https://www.cna.com.tw/news/acn/202612110072.aspx"}
+          {
+            "name": "中央社：中國駐美大使謝鋒預告川習四會G20期間有望登場",
+            "url": "https://www.cna.com.tw/news/acn/202612110072.aspx"
+          }
         ]
       },
       {
@@ -99,9 +126,16 @@
         "watch": [
           "政院後續是否提出具體預算、用電規劃與分年時程"
         ],
-        "tags": ["科技AI", "政治", "工程"],
+        "tags": [
+          "科技AI",
+          "政治",
+          "工程"
+        ],
         "sources": [
-          {"name": "中央社：總統宣布台灣智慧國家行動方案", "url": "https://www.cna.com.tw/news/aipl/202612110107.aspx"}
+          {
+            "name": "中央社：總統宣布台灣智慧國家行動方案",
+            "url": "https://www.cna.com.tw/news/aipl/202612110107.aspx"
+          }
         ]
       },
       {
@@ -121,9 +155,15 @@
         "watch": [
           "新政府首波加薩、伊朗政策表態與執政聯盟能否穩住過半"
         ],
-        "tags": ["國際", "政治"],
+        "tags": [
+          "國際",
+          "政治"
+        ],
         "sources": [
-          {"name": "中央社：艾森科特拉下尼坦雅胡成以色列總理", "url": "https://www.cna.com.tw/news/aopl/202612110055.aspx"}
+          {
+            "name": "中央社：艾森科特拉下尼坦雅胡成以色列總理",
+            "url": "https://www.cna.com.tw/news/aopl/202612110055.aspx"
+          }
         ]
       }
     ],
@@ -153,8 +193,14 @@
           "依報導：兒童為收養法制核心主體，系爭規定於上開範圍違反兒童最佳利益及憲法保障兒少人格發展（判決字號報導未載）"
         ],
         "laws": [
-          {"name": "兒童及少年福利與權益保障法 §16 I", "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=16"},
-          {"name": "民法 §1079", "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=1079"}
+          {
+            "name": "兒童及少年福利與權益保障法 §16 I",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050001&flno=16"
+          },
+          {
+            "name": "民法 §1079",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=1079"
+          }
         ],
         "practice": [
           "家事代理｜已自行覓得收養人（非六親等內旁系血親）之認可聲請，可援引本判決主張毋須先經媒合，並請法院函請主管機關協助評估",
@@ -163,9 +209,15 @@
         "watch": [
           "衛福部是否修正兒少權益法 §16 及評估作業流程"
         ],
-        "tags": ["家事", "司法制度"],
+        "tags": [
+          "家事",
+          "司法制度"
+        ],
         "sources": [
-          {"name": "自由時報：兒少已覓得適合收養人仍須透過機構媒合 憲法法庭宣告違憲", "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5670076"}
+          {
+            "name": "自由時報：兒少已覓得適合收養人仍須透過機構媒合 憲法法庭宣告違憲",
+            "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5670076"
+          }
         ]
       },
       {
@@ -185,20 +237,33 @@
           "舉證核心｜爭議票數是否大於勝負差距，及程序瑕疵與結果的因果關聯"
         ],
         "laws": [
-          {"name": "公職人員選舉罷免法 §118 I", "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=118"},
-          {"name": "公職人員選舉罷免法 §128", "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=128"}
+          {
+            "name": "公職人員選舉罷免法 §118 I",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=118"
+          },
+          {
+            "name": "公職人員選舉罷免法 §128",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=128"
+          }
         ],
         "practice": [
-          "選舉訴訟｜15 日為不變期間性質，驗票期間不當然停止計算，起訴應以公告日起算確認",
+          "選舉訴訟｜15 日期間自當選人名單公告日起算，宜以公告日回推確認起訴期限，勿以驗票完成日起算",
           "訴訟策略｜選罷法 §128 排除認諾、自認效力，爭點事實仍須法院調查，應逐票袋整理瑕疵清單"
         ],
         "watch": [
           "花蓮地院公布重新計票結果，及張峻陣營起訴日期"
         ],
-        "tags": ["行政", "政治", "司法制度"],
+        "tags": [
+          "行政",
+          "政治",
+          "司法制度"
+        ],
         "thread": "tw-local-election-2026",
         "sources": [
-          {"name": "中央社：花蓮縣長選舉重新計票作業完成", "url": "https://www.cna.com.tw/news/aipl/202612110234.aspx"}
+          {
+            "name": "中央社：花蓮縣長選舉重新計票作業完成",
+            "url": "https://www.cna.com.tw/news/aipl/202612110234.aspx"
+          }
         ]
       },
       {
@@ -218,20 +283,35 @@
           "個資｜以不法利益為意圖違法利用個資且足生損害，適用個資法 §41"
         ],
         "laws": [
-          {"name": "個人資料保護法 §41", "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=41"},
-          {"name": "刑法 §132 I", "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=132"},
-          {"name": "通訊保障及監察法 §11-1", "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0060044&flno=11-1"}
+          {
+            "name": "個人資料保護法 §41",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=41"
+          },
+          {
+            "name": "刑法 §132 I",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=132"
+          },
+          {
+            "name": "通訊保障及監察法 §11-1",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0060044&flno=11-1"
+          }
         ],
         "practice": [
           "被害人｜通聯遭外流者可依個資法請求損害賠償，並留意國家賠償可能",
-          "辯護方向｜繳回不法所得可主張貪污治罪條例自白減刑要件，惟仍須偵審自白"
+          "辯護方向｜被告已繳回不法所得，可評估主張貪污治罪條例自白並繳交所得之減刑規定（須符合條文所定自白時點）"
         ],
         "watch": [
           "北院分案審理及是否追查其他調閱案件程序漏洞"
         ],
-        "tags": ["刑事", "個資"],
+        "tags": [
+          "刑事",
+          "個資"
+        ],
         "sources": [
-          {"name": "中時新聞網：騙檢察官調通聯賣給放貸集團撈416萬", "url": "https://www.chinatimes.com/realtimenews/20261211001687-260402"}
+          {
+            "name": "中時新聞網：騙檢察官調通聯賣給放貸集團撈416萬",
+            "url": "https://www.chinatimes.com/realtimenews/20261211001687-260402"
+          }
         ]
       },
       {
@@ -252,15 +332,27 @@
           "依中央社報導：最高法院駁回上訴，維持殺人罪 13 年；判決理由及字號報導未載"
         ],
         "laws": [
-          {"name": "刑法 §271 I", "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=271"},
-          {"name": "刑法 §277 II", "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=277"}
+          {
+            "name": "刑法 §271 I",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=271"
+          },
+          {
+            "name": "刑法 §277 II",
+            "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=277"
+          }
         ],
         "watch": [
           "最高法院判決書公開後之殺意認定理由"
         ],
-        "tags": ["刑事", "家事"],
+        "tags": [
+          "刑事",
+          "家事"
+        ],
         "sources": [
-          {"name": "中央社：彰化鹿港里長毆妻致死 最高法院依殺人罪判13年定讞", "url": "https://www.cna.com.tw/news/asoc/202612110086.aspx"}
+          {
+            "name": "中央社：彰化鹿港里長毆妻致死 最高法院依殺人罪判13年定讞",
+            "url": "https://www.cna.com.tw/news/asoc/202612110086.aspx"
+          }
         ]
       }
     ]
